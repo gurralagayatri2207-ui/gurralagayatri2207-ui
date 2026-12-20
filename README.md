@@ -8,7 +8,7 @@ I build independent machine learning, deep learning and document intelligence pr
 
 ## AI/ML Engineering Portfolio
 
-**[Explore my AI/ML portfolio](https://gayatri-sowmya-ai-ml.ngurrala.chatgpt.site)**
+**[Explore my AI/ML portfolio](https://github.com/gurralagayatri2207-ui/AI-ML-Portfolio)**
 
 Discover my projects, technical architecture, implementation decisions, documented experimental results and GitHub source code.
 
